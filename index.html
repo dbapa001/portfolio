@@ -1,0 +1,452 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>My Portfolio</title>
+    <link rel="stylesheet" href="style.css" />
+    <link rel="stylesheet" href="mediaqueries.css" />
+  </head>
+  <body>
+    <nav id="desktop-nav">
+      <div class="logo"></div>
+      <div>
+        <ul class="nav-links">
+          <li><a href="#about">About</a></li>
+          <li><a href="#experience">Experience</a></li>
+          <li><a href="#projects">Projects</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </div>
+    </nav>
+    <nav id="hamburger-nav">
+      <div class="logo">Diana Bapary</div>
+      <div class="hamburger-menu">
+        <div class="hamburger-icon" onclick="toggleMenu()">
+          <span></span>
+          <span></span>
+          <span></span>
+        </div>
+        <div class="menu-links">
+          <li><a href="#about" onclick="toggleMenu()">About</a></li>
+          <li><a href="#experience" onclick="toggleMenu()">Experience</a></li>
+          <li><a href="#projects" onclick="toggleMenu()">Projects</a></li>
+          <li><a href="#contact" onclick="toggleMenu()">Contact</a></li>
+        </div>
+      </div>
+    </nav>
+    <section id="profile">
+      <div class="section__pic-container">
+        <img src="./assets/dp.jpg" alt="Diana Bapary profile picture" />
+      </div>
+      <div class="section__text">
+        <p class="section__text__p1">Hello, I'm</p>
+        <h1 class="title">Diana Bapary</h1>
+        <div class="btn-container">
+          <button
+            class="btn btn-color-2"
+            onclick="window.open('./assets/resume-example.pdf')"
+          >
+            Download CV
+          </button>
+          <button class="btn btn-color-1" onclick="location.href='./#contact'">
+            Contact Info
+          </button>
+        </div>
+        <div id="socials-container">
+          <img
+            src="./assets/linkedin.png"
+            alt="My LinkedIn profile"
+            class="icon"
+            onclick="location.href='https://www.linkedin.com/in/diana-bapary-99926b1b7/'"
+          />
+          <img
+            src="./assets/github.png"
+            alt="My Github profile"
+            class="icon"
+            onclick="location.href='https://github.com/dbapa001'"
+          />
+        </div>
+      </div>
+    </section>
+    <section id="about">
+      <p class="section__text__p1"></p>
+      <h1 class="title">About Me</h1>
+
+      
+        <div class="details-container2">
+          <img
+            src="./assets/graduate.png"
+            alt="Education icon"
+            class="icon"
+          />
+          <h3>Education</h3>
+          <p>B.Sc. Computer Science<br /> Goldsmiths University Of London</p>
+        </div>
+      </div></p>
+      <div class="text-container">
+      
+          
+      <div class="section-container">
+        <div class="section__pic-container">
+          <img
+            src="./assets/dp2.jpg"
+            alt="Profile picture"
+            class="about-pic"
+          />
+        </div>
+        <div class="about-details-container">
+          <div class="about-containers">
+            <div class="details-container">
+              <img
+                src="./assets/experience.png"
+                alt="Experience icon"
+                class="icon"
+              />
+              <h3>Experience</h3>
+              <p>4+ years <br /> Student Ambassador</p>
+            </div>
+
+            <div class="details-container">
+              <img
+                src="./assets/education.png"
+                alt="Education icon"
+                class="icon"
+              />
+              <h3>Experience</h3>
+              <p>2+ years <br /> IT Service Desk Assistant</p>
+            </div>
+            <br/>
+
+
+            I am a motivated and versatile Computer Science graduate with First Class Honours from Goldsmiths, University of London, with a strong blend of technical expertise and customer service experience. I have worked in IT support, technical advising, and passenger service, where I developed excellent communication, problem-solving, and organizational skills. I have hands-on experience with Python, JavaScript, HTML, CSS, Java, MySQL, and MongoDB, and have completed projects in machine learning, app development, database systems, and creative coding. Beyond my technical abilities, I am passionate about mentoring, event organization, and cultural activities, having served as a student ambassador, mentor, and dance choreographer. I am fluent in Bengali, conversational in Hindi and Urdu, and enjoy Bharatanatyam dance, playing guitar, and practicing karate, which reflect my well-rounded and dynamic personality.
+            </p>
+          </div>
+        </div>
+      </div>
+      <img
+        src="./assets/arrow.png"
+        alt="Arrow icon"
+        class="icon arrow"
+        onclick="location.href='./#experience'"
+      />
+    </section>
+    <section id="experience">
+      <p class="section__text__p1">Explore My</p>
+      <h1 class="title">Experience</h1>
+      <div class="experience-details-container">
+        <div class="about-containers">
+          <div class="details-container">
+            <h2 class="experience-sub-title">Frontend Development</h2>
+            <div class="article-container">
+              <article>
+                <img
+                  src="./assets/checkmark.png"
+                  alt="Experience icon"
+                  class="icon"
+                />
+                <div>
+                  <h3>HTML</h3>
+                  <p>Experienced</p>
+                </div>
+              </article>
+              <article>
+                <img
+                  src="./assets/checkmark.png"
+                  alt="Experience icon"
+                  class="icon"
+                />
+                <div>
+                  <h3>CSS</h3>
+                  <p>Experienced</p>
+                </div>
+              </article>
+              <article>
+                <img
+                  src="./assets/checkmark.png"
+                  alt="Experience icon"
+                  class="icon"
+                />
+                <div>
+                  <h3>Python</h3>
+                  <p>Experienced</p>
+                </div>
+              </article>
+              
+              <article>
+                <img
+                  src="./assets/checkmark.png"
+                  alt="Experience icon"
+                  class="icon"
+                />
+                <div>
+                  <h3>JavaScript</h3>
+                  <p>Intermediate</p>
+                </div>
+              </article>
+              <article>
+                <img
+                  src="./assets/checkmark.png"
+                  alt="Experience icon"
+                  class="icon"
+                />
+                <div>
+                  <h3>Java</h3>
+                  <p>Intermediate</p>
+                </div>
+              </article>
+            </div>
+          </div>
+          <div class="details-container">
+            <h2 class="experience-sub-title">Backend Development</h2>
+            <div class="article-container">
+              <article>
+                <img
+                  src="./assets/checkmark.png"
+                  alt="Experience icon"
+                  class="icon"
+                />
+                <div>
+                  <h3>MySQL</h3>
+                  <p>Intermediate</p>
+                </div>
+              </article>
+              <article>
+                <img
+                  src="./assets/checkmark.png"
+                  alt="Experience icon"
+                  class="icon"
+                />
+                <div>
+                  <h3>Node JS</h3>
+                  <p>Intermediate</p>
+                </div>
+              </article>
+              <article>
+                <img
+                  src="./assets/checkmark.png"
+                  alt="Experience icon"
+                  class="icon"
+                />
+                <div>
+                  <h3>MongoDB</h3>
+                  <p>Basic</p>
+                </div>
+              </article>
+              <article>
+                <img
+                  src="./assets/checkmark.png"
+                  alt="Experience icon"
+                  class="icon"
+                />
+                <div>
+                  <h3>Git</h3>
+                  <p>Intermediate</p>
+                </div>
+              </article>
+            </div>
+          </div>
+        </div>
+      </div>
+      <img
+        src="./assets/arrow.png"
+        alt="Arrow icon"
+        class="icon arrow"
+        onclick="location.href='./#projects'"
+      />
+    </section>
+    <section id="projects">
+      <p class="section__text__p1">Browse My Recent</p>
+      <h1 class="title">Projects</h1>
+      <div class="experience-details-container">
+        <div class="about-containers">
+
+          
+          <div class="details-container color-container">
+            <div class="article-container">
+              <a href="http://doc.gold.ac.uk/~dbapa001/music-vis/" class="image main"><img src="assets/music-vis.png" alt="MUSIC VISUALISATION PROJECT"class="project-img" /></a>
+              
+            </div>
+            <h2 class="experience-sub-title project-title">MUSIC VISUALISATION PROJECT</h2><p>This project has 7 different Visualisation background, 3 music and microphone.You can change those by using keyboard. <br> (key info: H – Help, V (or 1-7) - Visualisation menu, M or (Q, W, E) – Music menu, R – Microphone, I – track info, S – stop, Space – play/pause).</p>
+            <br/>
+            <div class="btn-container">
+              
+              <button
+                class="btn btn-color-2 project-btn"
+                onclick="location.href='http://doc.gold.ac.uk/~dbapa001/music-vis/'"
+              >
+                Check it out 
+              </button>
+            </div>
+          </div>
+
+
+
+          <div class="details-container color-container">
+            <div class="article-container">
+              <a href="http://doc.gold.ac.uk/~dbapa001/gameproject1/" class="image fit"><img src="assets/game.png" alt="Game project"class= "project-img" /></a>
+            </div>
+            <h2 class="experience-sub-title project-title">Game Project </h2><p>2D sidesliding game by using javaScript and p5.js library</p><br>
+            <div class="btn-container">
+              
+              
+              <button
+                class="btn btn-color-2 project-btn"
+                onclick="location.href='http://doc.gold.ac.uk/~dbapa001/gameproject1/'"
+              >
+                Play
+              </button>
+            </div>
+          </div> 
+          
+
+          
+           
+      
+
+          <div class="details-container color-container">
+            <div class="article-container">
+              <a href="https://youtu.be/hPoO6wLkLsU" class="image fit"><img src="assets/yogapose.jpg" alt="YogaposeEstimate by using Machine learning"class= "project-img"/></a>
+            </div>
+            <h2 class="experience-sub-title project-title">Yoga Pose Estimation</h2><p>Final year project - By using computer vision like, Deep Learning, Machine Learning and Artificial Intelligence this model can estimate and classify 5 different yoga poses</p><br>
+            <div class="btn-container">
+
+              <button
+                class="btn btn-color-2 project-btn"
+                onclick="location.href='https://github.com/dbapa001/finalProject'"
+              >
+                Github
+              </button>
+              <button
+                class="btn btn-color-2 project-btn"
+                onclick="location.href='https://youtu.be/hPoO6wLkLsU'"
+              >
+                learn more
+              </button>
+            </div>
+          </div>
+
+          
+
+          <div class="details-container color-container">
+            <div class="article-container">
+              <a href="https://drive.google.com/file/d/1shzVsCQz51zgxTNLIU3SsS3xLC1exxmH/view?usp=sharing" class="image main"><img src="assets/softwareProject.jpg" alt="Software project"class="project-img" /></a>
+              
+            </div>
+            <h2 class="experience-sub-title project-title">AGILE SAVER</h2> <h3>Software Project </h3><br><p>As a group project, we made a personal budgeting android application by using Android Studio for frontend and Node.js PostgreSQL, Tensorflow for backend. <br/>
+              please click download button to download the apk of the software.</p> <br>
+            <div class="btn-container">
+              
+              <button
+                class="btn btn-color-2 project-btn"
+                onclick="location.href='https://drive.google.com/file/d/1shzVsCQz51zgxTNLIU3SsS3xLC1exxmH/view?usp=sharing'"
+              >
+                Download 
+              </button>
+            </div>
+          </div>
+
+
+          <div class="details-container color-container">
+            <div class="article-container">
+              <a href="https://github.com/dbapa001/Todo/tree/main/part3" class="image main"><img src="assets/list.PNG" alt="TODo Application"class="project-img" /></a>
+              
+            </div>
+            <h2 class="experience-sub-title project-title">To Do Application</h2> <br><p>To Do is a simple application made by Java and GUI where user can creat task and able to castomise it by Status, Importance, colour, category.</p><br>
+            <div class="btn-container"> 
+              
+              <button
+                class="btn btn-color-2 project-btn"
+                onclick="location.href='https://github.com/dbapa001/Todo/tree/main/part3'"
+              >
+                Check it out  
+              </button>
+            </div>
+          </div>
+
+          <div class="details-container color-container">
+            <div class="article-container">
+              <a href="http://doc.gold.ac.uk/~dbapa001/webdev/" class="image main"><img src="assets/bangladesh.png" alt="website about Bangladesh"class="project-img" /></a>
+              
+            </div>
+            <h2 class="experience-sub-title project-title">Bangladesh website</h2> <br><p>Designed a tourism website about Bangladesh by using HTML and CSS.</p><br>
+            <div class="btn-container"> 
+              
+              <button
+                class="btn btn-color-2 project-btn"
+                onclick="location.href='http://doc.gold.ac.uk/~dbapa001/webdev/'"
+              >
+                Visit website  
+              </button>
+            </div>
+          </div>
+
+
+          <div class="details-container color-container">
+            <div class="article-container">
+              <a href="https://gitlab.doc.gold.ac.uk/dbapa001/myapp" class="image main"><img src="assets/final-app-pic.PNG" alt="webapplication Calorie Buddy"class="project-img" /></a>
+              
+            </div>
+            <h2 class="experience-sub-title project-title">Calorie Buddy</h2> <h3>Web Application</h3><br><p>This is a calories database project by using MongoDB which allow to user to register, login and use the website and logout. When a user registers all the date store and update the user list with the information.</p><br>
+            <div class="btn-container"> 
+              
+              <button
+                class="btn btn-color-2 project-btn"
+                onclick="location.href='https://gitlab.doc.gold.ac.uk/dbapa001/myapp'"
+              >
+                Find out more  
+              </button>
+            </div>
+          </div>
+
+
+
+
+        </div>
+      </div>
+      <img
+        src="./assets/arrow.png"
+        alt="Arrow icon"
+        class="icon arrow"
+        onclick="location.href='./#contact'"
+      />
+    </section>
+    <section id="contact">
+      <p class="section__text__p1">Get in Touch</p>
+      <h1 class="title">Contact Me</h1>
+      <div class="contact-info-upper-container">
+        <div class="contact-info-container">
+          <img
+            src="./assets/email.png"
+            alt="Email icon"
+            class="icon contact-icon email-icon"
+          />
+          <p><a href="mailto:examplemail@gmail.com">dianahossain09@gmail.com</a></p>
+        </div>
+        <div class="contact-info-container">
+          <img
+            src="./assets/linkedin.png"
+            alt="LinkedIn icon"
+            class="icon contact-icon"
+          />
+          <p><a href="https://www.linkedin.com/in/diana-bapary-99926b1b7/">LinkedIn</a></p>
+        </div>
+      </div>
+    </section>
+    <footer>
+      <nav>
+        <div class="nav-links-container">
+          <ul class="nav-links">
+            <li><a href="#about">About</a></li>
+            <li><a href="#experience">Experience</a></li>
+            <li><a href="#projects">Projects</a></li>
+            <li><a href="#contact">Contact</a></li>
+          </ul>
+        </div>
+      </nav>
+      <p>Copyright &#169; 2023 Diana. All Rights Reserved.</p>
+    </footer>
+    <script src="script.js"></script>
+  </body>
+</html>
